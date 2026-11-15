@@ -1,0 +1,49 @@
+[
+    {
+        "type": "BankAccount",
+        "account_number": "ACC100",
+        "holder_name": "Ali",
+        "pin": "1234",
+        "balance": 1500,
+        "is_frozen": false,
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 500,
+                "balance_after": 1500
+            }
+        ]
+    },
+    {
+        "type": "SavingsAccount",
+        "account_number": "ACC200",
+        "holder_name": "Sara",
+        "pin": "1111",
+        "balance": 5200.0,
+        "is_frozen": false,
+        "transactions": [
+            {
+                "type": "interest",
+                "amount": 200.0,
+                "balance_after": 5200.0
+            }
+        ],
+        "interest_rate": 0.04
+    },
+    {
+        "type": "CurrentAccount",
+        "account_number": "ACC300",
+        "holder_name": "Nabeel",
+        "pin": "2222",
+        "balance": -1000,
+        "is_frozen": false,
+        "transactions": [
+            {
+                "type": "withdraw",
+                "amount": 3000,
+                "balance_after": -1000
+            }
+        ],
+        "overdraft_limit": 5000
+    }
+]
